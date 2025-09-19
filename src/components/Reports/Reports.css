@@ -1,0 +1,148 @@
+.date-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.date-filter label {
+  font-weight: 500;
+}
+
+.date-filter input {
+  padding: 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.analytics-dashboard {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #3498db;
+  margin: 10px 0;
+}
+
+.stat-label {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin: 0;
+}
+
+.report-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.report-section {
+  border: 1px solid #ecf0f1;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.report-section h3 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  border-bottom: 1px solid #ecf0f1;
+  padding-bottom: 10px;
+}
+
+.department-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.department-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dept-name {
+  min-width: 100px;
+  font-weight: 500;
+}
+
+.bar-container {
+  flex: 1;
+  height: 20px;
+  background-color: #ecf0f1;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  background-color: #3498db;
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+.dept-count {
+  min-width: 30px;
+  text-align: right;
+  font-weight: 500;
+}
+
+.activity-list {
+  list-style: none;
+  padding: 0;
+}
+
+.activity-item {
+  display: flex;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-time {
+  color: #7f8c8d;
+  font-size: 12px;
+  min-width: 80px;
+}
+
+.activity-text {
+  flex: 1;
+}
+
+.data-export {
+  border-top: 1px solid #ecf0f1;
+  padding-top: 20px;
+}
+
+.data-export h3 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.export-options {
+  display: flex;
+  gap: 15px;
+}

@@ -1,0 +1,12 @@
+.payroll-form {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  max-width: 800px;
+}
+
+.read-only {
+  background-color: #f8f9fa;
+  cursor: not-allowed;
+}

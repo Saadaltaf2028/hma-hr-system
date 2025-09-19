@@ -1,0 +1,50 @@
+.attendance-actions {
+  margin-bottom: 30px;
+}
+
+.attendance-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  max-width: 400px;
+}
+
+.attendance-card h3 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.attendance-card p {
+  margin: 10px 0;
+}
+
+.attendance-history {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.attendance-table th,
+.attendance-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.attendance-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.attendance-table tr:hover {
+  background-color: #f8f9fa;
+}

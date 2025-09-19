@@ -1,0 +1,12 @@
+[build]
+  publish = "build"
+  functions = "functions"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[dev]
+  target = "react"
+  port = 3000 

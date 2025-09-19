@@ -1,0 +1,29 @@
+.leave-requests-table {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+
+.leave-requests-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leave-requests-table th,
+.leave-requests-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.leave-requests-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.leave-requests-table tr:hover {
+  background-color: #f8f9fa;
+}
